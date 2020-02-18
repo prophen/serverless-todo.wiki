@@ -7,3 +7,7 @@ https://github.com/christopherbiscardi/serverless-todo-netlify-fauna-egghead
    - https://hub.github.com/hub-alias.1.html
 - [Git command-line shortcuts](https://jonsuh.com/blog/git-command-line-shortcuts/)
 
+2. Initialize a new Gatsby project with a gitignore in yarn workspaces
+- https://git-scm.com/docs/git-add
+- https://git-scm.com/docs/git-reset
+
